@@ -1,0 +1,113 @@
+.navbar .nav-item{
+  padding-left: 20px;
+}
+.icon a{
+  padding-left: 5px;
+  padding-right: 10px;
+}
+.bag-popover {
+  display: none;
+  position: absolute;
+  top: 120%;
+  right: 0;
+  width: 250px;
+  
+}
+.bag-icon:focus + .bag-popover {
+  display: block;
+}
+.hcont a{
+  color: black;
+  display: block;
+  text-decoration: none;
+}
+.hcont a:hover{
+  text-decoration: underline;
+}
+li.dropdown:hover .dropdown-menu {
+  display: block;
+}
+.dropdownmenu {
+  position: relative;
+  width: 300px;
+}
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  width: 300px;
+  z-index: 1000;
+}
+.cont1 a{
+  color: black;
+  text-decoration: none;
+}
+.cont1 a:hover{
+  text-decoration: underline;
+}
+
+
+.menu img{
+  height: 25px;
+  width: auto;
+  margin-top: 90px;
+}
+.menu{
+  white-space: nowrap;
+}
+.menu a{
+  color: black;
+  text-decoration: none;
+}
+.menu img:hover + p a {
+  color: blue;
+}
+.menu a:hover{
+  color: blue;
+}
+.menu::-webkit-scrollbar {
+  display: none;
+}
+
+
+.body {
+  margin-top: 50px;
+}
+.cont a{
+  color: blue;
+  text-decoration: none;
+}
+.cont a:hover{
+  text-decoration: underline;
+}
+
+.footcont a{
+  text-decoration: none;
+}
+.footcont a:hover{
+  text-decoration: underline;
+}
+
+
+.footer p{
+  font-size: small;
+  color: gray;
+}
+footer a{
+  color: black ;
+  text-decoration: none;
+  font-size: small;
+}
+footer a:hover{
+  text-decoration: underline;
+}
+.foot a{
+  text-decoration: underline;
+  color: blue;
+  font-size: small;
+}
+.foot1 a{
+  color: black ;
+  text-decoration: none;
+  font-size: small;
+}

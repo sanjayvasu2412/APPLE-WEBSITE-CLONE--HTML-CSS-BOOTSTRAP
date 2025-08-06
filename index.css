@@ -1,0 +1,136 @@
+.navbar .nav-item{
+    padding-left: 20px;
+}
+.icon a{
+    padding-left: 5px;
+    padding-right: 10px;
+}
+.bag-popover {
+  display: none;
+  position: absolute;
+  top: 120%;
+  right: 0;
+  width: 250px;
+  
+}
+.bag-icon:focus + .bag-popover {
+  display: block;
+}
+.hcont a{
+    color: black;
+    display: block;
+}
+.hcont a:hover{
+    text-decoration: underline;
+}
+li.dropdown:hover .dropdown-menu {
+  display: block;
+}
+.dropdownmenu {
+  position: relative;
+  width: 300px;
+}
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  width: 300px;
+  z-index: 1000;
+}
+.cont a{
+    color: black;
+    text-decoration: none;
+}
+.cont a:hover{
+    text-decoration: underline;
+}
+
+
+
+.body{
+    margin-top: 80px;
+}
+.body h1{
+    font-size: 60px;
+}
+.body p{
+    font-size: 30px;
+}
+.body .buttons button{
+   font-size: 20px;
+}
+.bubble {
+    background-color: #0071e3;
+    color: white;
+    border-radius: 30px;
+    padding: 20px 30px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    max-width: 400px;
+    position: relative;
+    margin-bottom: 20px;
+  }
+.emoji::after {
+    content: '😎';
+    position: absolute;
+    top: 1px;
+    left: 0px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+}
+a{
+    text-decoration: none;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgb(170, 170, 170); 
+  border: none;
+  margin: 4px;
+  opacity: 0.5;
+  transition: background-color 0.3s, opacity 0.3s;
+}
+.carousel-indicators .active {
+  background-color: rgb(0, 0, 0); 
+  opacity: 1;
+}
+.carousel-indicators :hover{
+    background-color: blue;
+}
+.responsive-img {
+    width: 100%;
+    height: auto;
+}
+
+@media (min-width: 992px) {
+    .responsive-img {
+      width: 70% !important;
+    }
+}
+
+
+.footer p{
+    font-size: small;
+    color: gray;
+}
+
+footer a{
+    color: black ;
+    text-decoration: none;
+    font-size: small;
+}
+footer a:hover{
+    text-decoration: underline;
+}
+.foot a{
+    text-decoration: underline;
+    color: blue;
+}
+.foot1 a{
+    color: black ;
+    text-decoration: none;
+    font-size: small;
+}
