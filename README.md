@@ -1,12 +1,12 @@
 Apple Website Clone project
 
-A responsive, multi-page frontend clone of the official Apple website using HTML5, CSS3, and Bootstrap 5.[With some modifications]
+A responsive, multi-page frontend clone of the official Apple website using HTML5, CSS3, and Bootstrap 5. **[With some modifications]**
 
 👨‍💻 Developer : Sanjay V
 
 🎯 Objective :
 
-      To replicate the core UI/UX of the Apple website to improve frontend development skills, focusing on responsive design, Bootstrap layouting, and modular HTML/CSS practices.
+      To replicate the core UI/UX of the Apple website to improve frontend development skills, focusing on responsive design, Bootstrap layouting, and modular HTML/CSS/BOOTSTRAP practices.
 
 🛠️ Tech Stack :
    * HTML5 – Structure, semantics, form elements..
@@ -23,7 +23,7 @@ A responsive, multi-page frontend clone of the official Apple website using HTML
 
 | Page               | Description                                                                     |
 |--------------------|---------------------------------------------------------------------------------|
-| `index.html`       | Home Page: Navbar, carousels, cards, banners, and foote.r                       |
+| `index.html`       | Home Page: Navbar, carousels, cards, banners, and footer                        |
 | `sign.html`        | Sign-In Page: Form UI with inputs and styling.                                  |
 | `orders.html`      | Orders Page: Order tracking and form design.                                    |
 | `suppport.html`    | Support Page: Support links, horizontal scroll menu, YouTube & AppleCare.       |
@@ -41,11 +41,15 @@ A responsive, multi-page frontend clone of the official Apple website using HTML
     - Apple-like visual design
 
 
+(No JavaScript or backend used in this version)
+
+🙌 Author Created by Sanjay V Aspiring Front-End Developer & Creative Web Designer
+
+⭐ Feedback & Support If you found this project helpful or inspiring:
+      ✅ Star this repository
+      ✅ Share it with others
+      ✅ Fork and improve it your own way!
 
 
 📝 License : 
       This is a student project for educational purposes only. Not affiliated with Apple Inc.
-
-
-
-
